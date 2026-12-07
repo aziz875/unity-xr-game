@@ -1,0 +1,15 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" xsi="http://www.w3.org/2001/XMLSchema-instance" engine="UnityEngine.UIElements" editor="UnityEditor.UIElements" noNamespaceSchemaLocation="../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <Style src="project://database/Assets/UI/HUD_Scenario1.uss?fileID=7433441132597879392&amp;guid=5e8af499400c62347964e5b27a943984&amp;type=3#HUD_Scenario1"/>
+    <ui:VisualElement class="modal-overlay">
+        <!-- 2. PANNEAU QCM -->
+        <ui:VisualElement name="qcm-panel" class="modal-card">
+            <ui:Label name="qcm-question" text="Question : Que faites-vous en premier ?" class="card-title text-info"/>
+            <ui:VisualElement name="qcm-options-container" class="options-container">
+                <ui:Button name="qcm-btn-0" text="✔ Signaler l&apos;accident et écarter les curieux" class="btn btn-option"/>
+                <ui:Button name="qcm-btn-1" text="Courir vers la victime immédiatement" class="btn btn-option"/>
+                <ui:Button name="qcm-btn-2" text="Déplacer la voiture accidentée" class="btn btn-option"/>
+                <ui:Button name="qcm-btn-3" text="Prendre des photos de l&apos;accident" class="btn btn-option"/>
+            </ui:VisualElement>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

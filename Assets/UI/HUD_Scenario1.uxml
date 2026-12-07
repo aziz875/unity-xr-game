@@ -1,0 +1,80 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" xsi="http://www.w3.org/2001/XMLSchema-instance" engine="UnityEngine.UIElements" editor="UnityEditor.UIElements" noNamespaceSchemaLocation="../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <Style src="project://database/Assets/UI/HUD_Scenario1.uss?fileID=7433441132597879392&amp;guid=5e8af499400c62347964e5b27a943984&amp;type=3#HUD_Scenario1"/>
+    <ui:VisualElement name="screen-container" class="screen-container" picking-mode="Ignore">
+        <!-- BANDEAU HUD SUPÉRIEUR (HEADER) -->
+        <ui:VisualElement name="hud-header" class="hud-header" picking-mode="Ignore">
+            <ui:VisualElement class="hud-top-row" picking-mode="Ignore">
+                <ui:VisualElement class="hud-col-left" picking-mode="Ignore">
+                    <ui:Label name="score-label" text="Score : 0 pts" class="badge-label score-badge" picking-mode="Ignore"/>
+                    <ui:Label name="gloves-label" text="Gants : Non enfilés ✖" class="badge-label gloves-badge" picking-mode="Ignore"/>
+                </ui:VisualElement>
+                <ui:VisualElement class="hud-col-center" picking-mode="Ignore">
+                    <ui:Label name="blood-title" text="ÉTAT DE LA VICTIME (RÉSERVE SANGUINE)" class="blood-title-label" picking-mode="Ignore"/>
+                    <ui:ProgressBar name="blood-bar" low-value="0" high-value="100" value="100" title="100%" class="custom-blood-bar" picking-mode="Ignore"/>
+                </ui:VisualElement>
+                <ui:VisualElement class="hud-col-right" picking-mode="Ignore">
+                    <ui:Label name="dangers-label" text="Dangers repérés : 0/3" class="badge-label dangers-badge" picking-mode="Ignore"/>
+                </ui:VisualElement>
+            </ui:VisualElement>
+            <ui:VisualElement class="hud-bottom-row" picking-mode="Ignore">
+                <ui:Label name="prompt-label" text="Chargement du scénario..." class="prompt-text" picking-mode="Ignore"/>
+            </ui:VisualElement>
+        </ui:VisualElement>
+
+        <!-- CONTENEUR DES FENÊTRES MODALES CONTEXTUELLES -->
+        <ui:VisualElement name="modal-overlay" class="modal-overlay hidden">
+            <!-- 1. BRIEFING (S1-E0) -->
+            <ui:VisualElement name="briefing-panel" class="modal-card hidden">
+                <ui:Label name="briefing-title" text="SCÉNARIO 1 : HÉMORRAGIE (ACCIDENT DE LA ROUTE)" class="card-title text-warning"/>
+                <ui:ScrollView class="card-scroll">
+                    <ui:Label name="briefing-content" text="Briefing du Croissant-Rouge : Sécurisez la zone, protégez-vous avec les gants, comprimez la plaie et alertez le SAMU (15)." class="card-body-text"/>
+                </ui:ScrollView>
+                <ui:Button name="start-briefing-btn" text="COMMENCER LA SIMULATION" class="btn btn-primary"/>
+            </ui:VisualElement>
+
+            <!-- 2. QCM (S1-E2, S1-E6) -->
+            <ui:VisualElement name="qcm-panel" class="modal-card hidden">
+                <ui:Label name="qcm-question" text="Question posée au secouriste ?" class="card-title text-info"/>
+                <ui:VisualElement name="qcm-options-container" class="options-container">
+                    <ui:Button name="qcm-btn-0" text="Option 1" class="btn btn-option"/>
+                    <ui:Button name="qcm-btn-1" text="Option 2" class="btn btn-option"/>
+                    <ui:Button name="qcm-btn-2" text="Option 3" class="btn btn-option"/>
+                    <ui:Button name="qcm-btn-3" text="Option 4" class="btn btn-option"/>
+                </ui:VisualElement>
+            </ui:VisualElement>
+
+            <!-- 3. MENU D'ACTIONS CONTEXTUEL (ACT : S1-E4, S1-E7) -->
+            <ui:VisualElement name="action-menu-panel" class="modal-card hidden">
+                <ui:Label name="action-menu-title" text="Évaluation de la victime" class="card-title text-info"/>
+                <ui:VisualElement name="action-buttons-container" class="options-container"/>
+            </ui:VisualElement>
+
+            <!-- 4. TÉLÉPHONE D'URGENCE (TEL : S1-E6) -->
+            <ui:VisualElement name="phone-panel" class="modal-card hidden">
+                <ui:Label text="ALERTE DES SECOURS" class="card-title text-info"/>
+                <ui:Label text="Composez le numéro d&apos;urgence approprié :" class="card-subtitle"/>
+                <ui:VisualElement class="phone-grid">
+                    <ui:Button name="phone-btn-15" text="15 (SAMU)" class="btn btn-phone"/>
+                    <ui:Button name="phone-btn-18" text="18 (Pompiers)" class="btn btn-phone"/>
+                    <ui:Button name="phone-btn-112" text="112 (Numéro Européen)" class="btn btn-phone"/>
+                    <ui:Button name="phone-btn-17" text="17 (Police)" class="btn btn-phone"/>
+                </ui:VisualElement>
+            </ui:VisualElement>
+
+            <!-- 5. FEEDBACK PÉDAGOGIQUE (RÉSULTAT D'ACTION) -->
+            <ui:VisualElement name="feedback-panel" class="modal-card hidden">
+                <ui:Label name="feedback-title" text="Résultat de l&apos;action" class="card-title text-success"/>
+                <ui:Label name="feedback-points" text="+10 points" class="feedback-points-badge"/>
+                <ui:Label name="feedback-message" text="Explication pédagogique du geste..." class="card-body-text feedback-body-text"/>
+                <ui:Button name="feedback-continue-btn" text="CONTINUER" class="btn btn-success btn-large"/>
+            </ui:VisualElement>
+
+            <!-- 6. ÉCRAN DE FIN DU SCÉNARIO -->
+            <ui:VisualElement name="end-panel" class="modal-card hidden">
+                <ui:Label name="end-title" text="SIMULATION TERMINÉE" class="card-title text-warning"/>
+                <ui:Label name="end-summary" text="Résumé du score..." class="card-body-text feedback-body-text"/>
+                <ui:Button name="restart-btn" text="RECOMMENCER LA SIMULATION" class="btn btn-warning btn-large"/>
+            </ui:VisualElement>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

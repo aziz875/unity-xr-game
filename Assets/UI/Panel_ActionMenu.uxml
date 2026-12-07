@@ -1,0 +1,15 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" xsi="http://www.w3.org/2001/XMLSchema-instance" engine="UnityEngine.UIElements" editor="UnityEditor.UIElements" noNamespaceSchemaLocation="../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <Style src="project://database/Assets/UI/HUD_Scenario1.uss?fileID=7433441132597879392&amp;guid=5e8af499400c62347964e5b27a943984&amp;type=3#HUD_Scenario1" />
+
+    <ui:VisualElement class="modal-overlay">
+        <!-- 3. MENU D'ACTIONS CONTEXTUEL (ACT : S1-E4, S1-E7) -->
+        <ui:VisualElement name="action-menu-panel" class="modal-card">
+            <ui:Label name="action-menu-title" text="Évaluation de la victime" class="card-title text-info" />
+            <ui:VisualElement name="action-buttons-container" class="options-container">
+                <ui:Button name="act-btn-0" text="✔ Parler à la victime (Prendre contact)" class="btn btn-option" />
+                <ui:Button name="act-btn-1" text="✔ Regarder la plaie (Localiser le saignement)" class="btn btn-option" />
+                <ui:Button name="act-btn-2" text="✖ Faire lever la victime" class="btn btn-option" />
+            </ui:VisualElement>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

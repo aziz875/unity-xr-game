@@ -1,0 +1,188 @@
+/* =========================================================================
+   STYLE SHEET USS POUR L'EDITOR WINDOW (UNITY UI TOOLKIT)
+   ========================================================================= */
+
+.editor-root {
+    width: 100%;
+    height: 100%;
+    background-color: #1e1e24;
+    padding: 16px;
+    flex-direction: column;
+    color: #e0e0e0;
+}
+
+.editor-header {
+    padding-bottom: 14px;
+    border-bottom-width: 2px;
+    border-bottom-color: #3b82f6;
+    margin-bottom: 16px;
+}
+
+.editor-title {
+    font-size: 18px;
+    -unity-font-style: bold;
+    color: #60a5fa;
+    letter-spacing: 0.5px;
+}
+
+.editor-subtitle {
+    font-size: 13px;
+    color: #9ca3af;
+    margin-top: 4px;
+}
+
+.editor-scroll {
+    flex-grow: 1;
+}
+
+.card-section {
+    background-color: #26262e;
+    border-radius: 8px;
+    border-width: 1px;
+    border-color: #3f3f4e;
+    padding: 16px;
+    margin-bottom: 16px;
+}
+
+.section-title {
+    font-size: 15px;
+    -unity-font-style: bold;
+    margin-bottom: 6px;
+}
+
+.text-accent {
+    color: #38bdf8;
+}
+
+.meta-label {
+    font-size: 12px;
+    color: #a1a1aa;
+    margin-bottom: 12px;
+}
+
+/* =========================================================================
+   TABLEAU USS EN FLEXBOX
+   ========================================================================= */
+.steps-table {
+    border-width: 1px;
+    border-color: #3f3f4e;
+    border-radius: 6px;
+    overflow: hidden;
+}
+
+.step-row {
+    flex-direction: row;
+    align-items: center;
+    padding: 8px 12px;
+    border-bottom-width: 1px;
+    border-bottom-color: #33333d;
+    background-color: #212128;
+}
+
+.header-row {
+    background-color: #18181e;
+    border-bottom-width: 2px;
+    border-bottom-color: #4b5563;
+}
+
+.col-id {
+    width: 70px;
+    font-size: 12px;
+}
+
+.col-desc {
+    flex-grow: 1;
+    font-size: 12px;
+}
+
+.col-type {
+    width: 60px;
+    -unity-text-align: middle-center;
+    font-size: 11px;
+}
+
+.col-status {
+    width: 90px;
+    -unity-text-align: middle-right;
+    font-size: 12px;
+}
+
+.text-bold {
+    -unity-font-style: bold;
+    color: #f3f4f6;
+}
+
+.text-success {
+    color: #4ade80;
+    -unity-font-style: bold;
+}
+
+.badge-type {
+    background-color: #374151;
+    border-radius: 4px;
+    padding: 2px 6px;
+    color: #93c5fd;
+    -unity-font-style: bold;
+}
+
+/* =========================================================================
+   BOUTONS DE L'ÉDITEUR
+   ========================================================================= */
+.actions-grid {
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    margin-top: 8px;
+}
+
+.editor-btn {
+    border-radius: 6px;
+    padding: 10px 16px;
+    font-size: 13px;
+    -unity-font-style: bold;
+    color: #ffffff;
+    border-width: 1px;
+    border-color: rgba(255, 255, 255, 0.15);
+    margin: 4px;
+    flex-grow: 1;
+    cursor: link;
+    transition-property: background-color, scale;
+    transition-duration: 0.1s;
+}
+
+.editor-btn:hover {
+    scale: 1.02 1.02;
+}
+
+.btn-blue {
+    background-color: #2563eb;
+}
+.btn-blue:hover {
+    background-color: #1d4ed8;
+}
+
+.btn-green {
+    background-color: #16a34a;
+}
+.btn-green:hover {
+    background-color: #15803d;
+}
+
+.btn-orange {
+    background-color: #d97706;
+}
+.btn-orange:hover {
+    background-color: #b45309;
+}
+
+.editor-footer {
+    padding-top: 10px;
+    border-top-width: 1px;
+    border-top-color: #33333d;
+    align-items: center;
+}
+
+.footer-text {
+    font-size: 11px;
+    color: #6b7280;
+}

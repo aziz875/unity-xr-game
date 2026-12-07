@@ -1,0 +1,14 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" xsi="http://www.w3.org/2001/XMLSchema-instance" engine="UnityEngine.UIElements" editor="UnityEditor.UIElements" noNamespaceSchemaLocation="../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <Style src="project://database/Assets/UI/HUD_Scenario1.uss?fileID=7433441132597879392&amp;guid=5e8af499400c62347964e5b27a943984&amp;type=3#HUD_Scenario1" />
+
+    <ui:VisualElement class="modal-overlay">
+        <!-- 1. PANNEAU BRIEFING (S1-E0) -->
+        <ui:VisualElement name="briefing-panel" class="modal-card">
+            <ui:Label text="SCÉNARIO 1 : HÉMORRAGIE (ACCIDENT DE LA ROUTE)" class="card-title text-warning" />
+            <ui:ScrollView class="card-scroll">
+                <ui:Label name="briefing-content" text="Briefing du Croissant-Rouge : Sécurisez la zone, protégez-vous avec les gants, comprimez la plaie et alertez le SAMU (15)." class="card-body-text" />
+            </ui:ScrollView>
+            <ui:Button name="start-briefing-btn" text="COMMENCER LA SIMULATION" class="btn btn-primary" />
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

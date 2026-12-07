@@ -1,0 +1,334 @@
+/* =========================================================================
+   FEUILLE DE STYLE USS OFFICIELLE POUR UNITY UI TOOLKIT & UI BUILDER
+   100% conforme aux propriétés supportées par Unity 6
+   ========================================================================= */
+
+/* Conteneur plein écran */
+.screen-container {
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    left: 0;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    justify-content: space-between;
+    align-items: center;
+    picking-mode: ignore;
+}
+
+/* =========================================================================
+   BANDEAU HUD SUPÉRIEUR (HEADER)
+   ========================================================================= */
+.hud-header {
+    width: 100%;
+    background-color: rgba(10, 15, 24, 0.94);
+    border-bottom-width: 2px;
+    border-bottom-color: rgba(56, 189, 248, 0.35);
+    padding: 12px 28px;
+    flex-direction: column;
+    picking-mode: ignore;
+}
+
+.hud-top-row {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+}
+
+.hud-col-left {
+    flex-direction: row;
+    align-items: center;
+    min-width: 320px;
+}
+
+.hud-col-center {
+    flex-direction: column;
+    align-items: center;
+    flex-grow: 1;
+    max-width: 620px;
+    margin-left: 20px;
+    margin-right: 20px;
+}
+
+.hud-col-right {
+    flex-direction: row;
+    justify-content: flex-end;
+    align-items: center;
+    min-width: 320px;
+}
+
+.hud-bottom-row {
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    margin-top: 6px;
+}
+
+/* =========================================================================
+   BADGES & LABELS TYPOGRAPHIQUES
+   ========================================================================= */
+.badge-label {
+    padding: 6px 14px;
+    border-radius: 6px;
+    font-size: 16px;
+    -unity-font-style: bold;
+    margin-right: 12px;
+}
+
+.score-badge {
+    color: #4ade80;
+    background-color: rgba(74, 222, 128, 0.12);
+    border-width: 1px;
+    border-color: rgba(74, 222, 128, 0.35);
+}
+
+.gloves-badge {
+    color: #f87171;
+    background-color: rgba(248, 113, 113, 0.12);
+    border-width: 1px;
+    border-color: rgba(248, 113, 113, 0.35);
+}
+
+.gloves-badge-ok {
+    color: #38bdf8;
+    background-color: rgba(56, 189, 248, 0.12);
+    border-width: 1px;
+    border-color: rgba(56, 189, 248, 0.35);
+}
+
+.dangers-badge {
+    color: #fbbf24;
+    background-color: rgba(251, 191, 36, 0.12);
+    border-width: 1px;
+    border-color: rgba(251, 191, 36, 0.35);
+}
+
+.blood-title-label {
+    color: #e2e8f0;
+    font-size: 14px;
+    -unity-font-style: bold;
+    letter-spacing: 1px;
+    margin-bottom: 4px;
+}
+
+.prompt-text {
+    color: #38bdf8;
+    font-size: 17px;
+    -unity-font-style: bold;
+    -unity-text-align: middle-center;
+}
+
+/* =========================================================================
+   BARRE DE SANG (PROGRESS BAR)
+   ========================================================================= */
+.custom-blood-bar {
+    width: 100%;
+    height: 26px;
+    min-height: 26px;
+    border-radius: 6px;
+}
+
+.custom-blood-bar .unity-progress-bar__container {
+    height: 26px;
+    min-height: 26px;
+}
+
+.custom-blood-bar .unity-progress-bar__background {
+    background-color: rgba(30, 41, 59, 0.95);
+    border-radius: 6px;
+    border-width: 1px;
+    border-color: rgba(255, 255, 255, 0.25);
+    height: 26px;
+    min-height: 26px;
+}
+
+.custom-blood-bar .unity-progress-bar__progress {
+    background-color: #e11d48;
+    border-radius: 5px;
+    height: 24px;
+    min-height: 24px;
+    transition-property: background-color;
+    transition-duration: 0.3s;
+}
+
+.custom-blood-bar .unity-progress-bar__title {
+    color: #ffffff;
+    font-size: 13px;
+    -unity-font-style: bold;
+}
+
+/* =========================================================================
+   MODALES ET CARTES FLOTTANTES (FLEXBOX CENTRÉ)
+   ========================================================================= */
+.modal-overlay {
+    position: absolute;
+    left: 0;
+    top: 135px;
+    right: 0;
+    bottom: 0;
+    justify-content: center;
+    align-items: center;
+    background-color: rgba(0, 0, 0, 0.60);
+}
+
+.modal-card {
+    width: 860px;
+    max-width: 90%;
+    max-height: 560px;
+    background-color: rgba(15, 23, 42, 0.96);
+    border-width: 1px;
+    border-color: rgba(255, 255, 255, 0.18);
+    border-radius: 12px;
+    padding: 24px 32px;
+    flex-direction: column;
+    align-items: center;
+}
+
+.card-title {
+    font-size: 22px;
+    -unity-font-style: bold;
+    -unity-text-align: middle-center;
+    margin-bottom: 14px;
+}
+
+.card-subtitle {
+    font-size: 16px;
+    color: #94a3b8;
+    margin-bottom: 16px;
+    -unity-text-align: middle-center;
+}
+
+.card-scroll {
+    max-height: 320px;
+    width: 100%;
+    margin-bottom: 20px;
+}
+
+.card-body-text {
+    font-size: 16px;
+    color: #e2e8f0;
+    white-space: normal;
+    -unity-text-align: upper-left;
+}
+
+.options-container {
+    width: 100%;
+    flex-direction: column;
+    margin-top: 10px;
+}
+
+.phone-grid {
+    width: 100%;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    margin-top: 10px;
+}
+
+.feedback-points-badge {
+    font-size: 24px;
+    color: #fbbf24;
+    -unity-font-style: bold;
+    margin-bottom: 12px;
+}
+
+/* =========================================================================
+   BOUTONS MODERNES AVEC PSEUDO-CLASSES (:hover, :active)
+   ========================================================================= */
+.btn {
+    border-radius: 8px;
+    padding: 12px 24px;
+    font-size: 16px;
+    -unity-font-style: bold;
+    color: #ffffff;
+    border-width: 1px;
+    border-color: rgba(255, 255, 255, 0.2);
+    margin-top: 6px;
+    margin-bottom: 6px;
+}
+
+.btn:hover {
+    border-color: rgba(255, 255, 255, 0.7);
+}
+
+.btn:active {
+    opacity: 0.82;
+}
+
+.btn-primary {
+    background-color: #0284c7;
+}
+.btn-primary:hover {
+    background-color: #0369a1;
+}
+
+.btn-success {
+    background-color: #16a34a;
+}
+.btn-success:hover {
+    background-color: #15803d;
+}
+
+.btn-warning {
+    background-color: #d97706;
+}
+.btn-warning:hover {
+    background-color: #b45309;
+}
+
+.btn-option {
+    background-color: #1e293b;
+    border-color: #334155;
+    color: #f1f5f9;
+    -unity-text-align: middle-left;
+    padding-left: 18px;
+    height: 52px;
+}
+.btn-option:hover {
+    background-color: #334155;
+    border-color: #38bdf8;
+}
+
+.btn-phone {
+    width: 48%;
+    height: 58px;
+    background-color: #0f172a;
+    border-color: #2563eb;
+    color: #93c5fd;
+    font-size: 18px;
+    margin-bottom: 14px;
+}
+.btn-phone:hover {
+    background-color: #1e3a8a;
+    color: #ffffff;
+}
+
+/* Couleurs utilitaires */
+.text-warning { color: #f59e0b; }
+.text-info { color: #38bdf8; }
+.text-success { color: #22c55e; }
+.text-danger { color: #ef4444; }
+
+.feedback-body-text {
+    font-size: 18px;
+    -unity-text-align: middle-center;
+    margin-top: 10px;
+    margin-bottom: 24px;
+    max-width: 760px;
+    line-height: 24px;
+}
+
+.btn-large {
+    min-width: 280px;
+    height: 52px;
+    font-size: 18px;
+    margin-top: 12px;
+}
+
+/* Classe utilitaire d'affichage */
+.hidden {
+    display: none;
+}
+

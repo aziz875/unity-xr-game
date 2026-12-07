@@ -1,0 +1,99 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" xsi="http://www.w3.org/2001/XMLSchema-instance" engine="UnityEngine.UIElements" editor="UnityEditor.UIElements" noNamespaceSchemaLocation="../../UIElementsSchema/UIElements.xsd" editor-extension-mode="True">
+    <Style src="project://database/Assets/Editor/ScenarioManagerWindow.uss?fileID=7433441132597879392&amp;guid=484458c1dfde97243a4b9d97f26ebe0e&amp;type=3#ScenarioManagerWindow" />
+
+    <ui:VisualElement class="editor-root">
+        <!-- HEADER DE L'ÉDITEUR -->
+        <ui:VisualElement class="editor-header">
+            <ui:Label text="PROJECT XR - GESTIONNAIRE DE SCÉNARIOS" class="editor-title" />
+            <ui:Label text="Outil de Level Design &amp; Validation (UI Toolkit Editor)" class="editor-subtitle" />
+        </ui:VisualElement>
+
+        <ui:ScrollView class="editor-scroll">
+            <!-- SECTION 1 : VUE D'ENSEMBLE DU SCÉNARIO 1 (HÉMORRAGIE) -->
+            <ui:VisualElement class="card-section">
+                <ui:Label text="Scénario 1 : Hémorragie (Accident de la route)" class="section-title text-accent" />
+                <ui:Label text="Attribué à : Membre 1 (Étudiant 1) | Statut : 100% Implémenté" class="meta-label" />
+
+                <!-- TABLEAU DE SUIVI DES ÉTAPES (UXML / USS) -->
+                <ui:VisualElement class="steps-table">
+                    <ui:VisualElement class="step-row header-row">
+                        <ui:Label text="Étape" class="col-id text-bold" />
+                        <ui:Label text="Description du geste médical" class="col-desc text-bold" />
+                        <ui:Label text="Type" class="col-type text-bold" />
+                        <ui:Label text="Statut" class="col-status text-bold" />
+                    </ui:VisualElement>
+
+                    <ui:VisualElement class="step-row">
+                        <ui:Label text="S1-E0" class="col-id" />
+                        <ui:Label text="Briefing &amp; Numéros d'urgence" class="col-desc" />
+                        <ui:Label text="UI" class="col-type badge-type" />
+                        <ui:Label text="Validé ✔" class="col-status text-success" />
+                    </ui:VisualElement>
+
+                    <ui:VisualElement class="step-row">
+                        <ui:Label text="S1-E1" class="col-id" />
+                        <ui:Label text="Repérer les 3 dangers (Raycast 3D)" class="col-desc" />
+                        <ui:Label text="EXP" class="col-type badge-type" />
+                        <ui:Label text="Validé ✔" class="col-status text-success" />
+                    </ui:VisualElement>
+
+                    <ui:VisualElement class="step-row">
+                        <ui:Label text="S1-E2" class="col-id" />
+                        <ui:Label text="Sécuriser la zone d'accident" class="col-desc" />
+                        <ui:Label text="QCM" class="col-type badge-type" />
+                        <ui:Label text="Validé ✔" class="col-status text-success" />
+                    </ui:VisualElement>
+
+                    <ui:VisualElement class="step-row">
+                        <ui:Label text="S1-E3" class="col-id" />
+                        <ui:Label text="Protection individuelle (Enfiler les gants)" class="col-desc" />
+                        <ui:Label text="EXP" class="col-type badge-type" />
+                        <ui:Label text="Validé ✔" class="col-status text-success" />
+                    </ui:VisualElement>
+
+                    <ui:VisualElement class="step-row">
+                        <ui:Label text="S1-E4" class="col-id" />
+                        <ui:Label text="Évaluation de la victime (Menu interactif)" class="col-desc" />
+                        <ui:Label text="ACT" class="col-type badge-type" />
+                        <ui:Label text="Validé ✔" class="col-status text-success" />
+                    </ui:VisualElement>
+
+                    <ui:VisualElement class="step-row">
+                        <ui:Label text="S1-E5" class="col-id" />
+                        <ui:Label text="Compression directe &amp; Stabilisation barre" class="col-desc" />
+                        <ui:Label text="SEQ" class="col-type badge-type" />
+                        <ui:Label text="Validé ✔" class="col-status text-success" />
+                    </ui:VisualElement>
+
+                    <ui:VisualElement class="step-row">
+                        <ui:Label text="S1-E6" class="col-id" />
+                        <ui:Label text="Alerte des secours (15 / 112)" class="col-desc" />
+                        <ui:Label text="TEL" class="col-type badge-type" />
+                        <ui:Label text="Validé ✔" class="col-status text-success" />
+                    </ui:VisualElement>
+
+                    <ui:VisualElement class="step-row">
+                        <ui:Label text="S1-E7" class="col-id" />
+                        <ui:Label text="Arrivée des secours (NavMeshAgent)" class="col-desc" />
+                        <ui:Label text="ACT" class="col-type badge-type" />
+                        <ui:Label text="Validé ✔" class="col-status text-success" />
+                    </ui:VisualElement>
+                </ui:VisualElement>
+            </ui:VisualElement>
+
+            <!-- SECTION 2 : CONTRÔLES RAPIDES DE L'ÉDITEUR -->
+            <ui:VisualElement class="card-section">
+                <ui:Label text="Actions Rapides de l'Éditeur" class="section-title text-accent" />
+                <ui:VisualElement class="actions-grid">
+                    <ui:Button name="btn-open-scene" text="Ouvrir la Scène S1 (Hémorragie)" class="editor-btn btn-blue" />
+                    <ui:Button name="btn-select-ui" text="Sélectionner le HUD (UI Toolkit)" class="editor-btn btn-green" />
+                    <ui:Button name="btn-bake-navmesh" text="Bake NavMesh de la Route" class="editor-btn btn-orange" />
+                </ui:VisualElement>
+            </ui:VisualElement>
+        </ui:ScrollView>
+
+        <ui:VisualElement class="editor-footer">
+            <ui:Label text="Projet XR - Simulation FPS Premiers Secours | Moteur UI Toolkit" class="footer-text" />
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

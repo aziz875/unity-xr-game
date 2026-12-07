@@ -6,7 +6,16 @@ EditorBuildSettings:
   serializedVersion: 2
   m_Scenes:
   - enabled: 1
+    path: Assets/Scenes/01_Hemorragie_VR.unity
+    guid: 8458bd2e004a3184db53b9a66b89df0f
+  - enabled: 1
+    path: Assets/Scenes/01_Hemorragie.unity
+    guid: 33d3d6d758d242744904272a9833ac59
+  - enabled: 1
     path: Assets/Scenes/SampleScene.unity
     guid: 99c9720ab356a0642a771bea13969a05
   m_configObjects:
+    com.unity.dt.app-ui: {fileID: 11400000, guid: 1b1c20d82303e4b5781c3ef50ac1449f, type: 2}
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}
+    com.unity.xr.management.loader_settings: {fileID: 11400000, guid: fa58b2db9e972cf419c2e4898ab374df, type: 2}
+    com.unity.xr.openxr.settings4: {fileID: 11400000, guid: 915bfdeb7f2d31d45ac45a2b17b7b7cb, type: 2}

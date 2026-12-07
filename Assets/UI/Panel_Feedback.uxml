@@ -1,0 +1,13 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" xsi="http://www.w3.org/2001/XMLSchema-instance" engine="UnityEngine.UIElements" editor="UnityEditor.UIElements" noNamespaceSchemaLocation="../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <Style src="project://database/Assets/UI/HUD_Scenario1.uss?fileID=7433441132597879392&amp;guid=5e8af499400c62347964e5b27a943984&amp;type=3#HUD_Scenario1" />
+
+    <ui:VisualElement class="modal-overlay">
+        <!-- 5. PANNEAU FEEDBACK PÉDAGOGIQUE -->
+        <ui:VisualElement name="feedback-panel" class="modal-card">
+            <ui:Label name="feedback-title" text="Action Correcte ! (+10 pts)" class="card-title text-success" />
+            <ui:Label name="feedback-points" text="+10 points" class="feedback-points-badge" />
+            <ui:Label name="feedback-message" text="Explication Croissant-Rouge : La compression directe sur la plaie réduit l'hémorragie et préserve le volume sanguin de la victime." class="card-body-text" />
+            <ui:Button name="feedback-continue-btn" text="CONTINUER" class="btn btn-success" />
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

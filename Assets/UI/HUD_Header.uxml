@@ -1,0 +1,26 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" xsi="http://www.w3.org/2001/XMLSchema-instance" engine="UnityEngine.UIElements" editor="UnityEditor.UIElements" noNamespaceSchemaLocation="../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <Style src="project://database/Assets/UI/HUD_Scenario1.uss?fileID=7433441132597879392&amp;guid=5e8af499400c62347964e5b27a943984&amp;type=3#HUD_Scenario1" />
+
+    <!-- BANDEAU HUD SUPÉRIEUR (HEADER) -->
+    <ui:VisualElement name="hud-header" class="hud-header">
+        <ui:VisualElement class="hud-top-row">
+            <ui:VisualElement class="hud-col-left">
+                <ui:Label name="score-label" text="Score : 0 pts" class="badge-label score-badge" />
+                <ui:Label name="gloves-label" text="Gants : Non enfilés ✖" class="badge-label gloves-badge" />
+            </ui:VisualElement>
+
+            <ui:VisualElement class="hud-col-center">
+                <ui:Label name="blood-title" text="ÉTAT DE LA VICTIME (RÉSERVE SANGUINE)" class="blood-title-label" />
+                <ui:ProgressBar name="blood-bar" low-value="0" high-value="100" value="100" title="100%" class="custom-blood-bar" />
+            </ui:VisualElement>
+
+            <ui:VisualElement class="hud-col-right">
+                <ui:Label name="dangers-label" text="Dangers repérés : 0/3" class="badge-label dangers-badge" />
+            </ui:VisualElement>
+        </ui:VisualElement>
+
+        <ui:VisualElement class="hud-bottom-row">
+            <ui:Label name="prompt-label" text="Consigne : Repérez les 3 dangers dans la scène..." class="prompt-text" />
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

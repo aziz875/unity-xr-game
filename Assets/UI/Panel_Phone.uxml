@@ -1,0 +1,17 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" xsi="http://www.w3.org/2001/XMLSchema-instance" engine="UnityEngine.UIElements" editor="UnityEditor.UIElements" noNamespaceSchemaLocation="../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <Style src="project://database/Assets/UI/HUD_Scenario1.uss?fileID=7433441132597879392&amp;guid=5e8af499400c62347964e5b27a943984&amp;type=3#HUD_Scenario1" />
+
+    <ui:VisualElement class="modal-overlay">
+        <!-- 4. PANNEAU TÉLÉPHONE (TEL : S1-E6) -->
+        <ui:VisualElement name="phone-panel" class="modal-card">
+            <ui:Label text="ALERTE DES SECOURS" class="card-title text-info" />
+            <ui:Label text="Composez le numéro d'urgence approprié :" class="card-subtitle" />
+            <ui:VisualElement class="phone-grid">
+                <ui:Button name="phone-btn-15" text="15 (SAMU)" class="btn btn-phone" />
+                <ui:Button name="phone-btn-18" text="18 (Pompiers)" class="btn btn-phone" />
+                <ui:Button name="phone-btn-112" text="112 (Numéro Européen)" class="btn btn-phone" />
+                <ui:Button name="phone-btn-17" text="17 (Police)" class="btn btn-phone" />
+            </ui:VisualElement>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

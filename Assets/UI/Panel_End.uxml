@@ -1,0 +1,12 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" xsi="http://www.w3.org/2001/XMLSchema-instance" engine="UnityEngine.UIElements" editor="UnityEditor.UIElements" noNamespaceSchemaLocation="../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <Style src="project://database/Assets/UI/HUD_Scenario1.uss?fileID=7433441132597879392&amp;guid=5e8af499400c62347964e5b27a943984&amp;type=3#HUD_Scenario1" />
+
+    <ui:VisualElement class="modal-overlay">
+        <!-- 6. PANNEAU DE FIN -->
+        <ui:VisualElement name="end-panel" class="modal-card">
+            <ui:Label name="end-title" text="SCÉNARIO 1 VALIDÉ AVEC SUCCÈS !" class="card-title text-warning" />
+            <ui:Label name="end-summary" text="Félicitations ! Vous avez appliqué l'ensemble du protocole de premiers secours en cas d'hémorragie routière." class="card-body-text" />
+            <ui:Button name="restart-btn" text="RECOMMENCER LA SIMULATION" class="btn btn-warning" />
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>
