@@ -114,18 +114,22 @@ namespace XRRescue.Editor
             if (rb == null)
             {
                 rb = Undo.AddComponent<Rigidbody>(go);
-                rb.mass = 0.4f;
-                rb.useGravity = true;
                 updated++;
             }
+            rb.mass = 0.25f;
+            rb.useGravity = false;
+            rb.isKinematic = false;
+            rb.interpolation = RigidbodyInterpolation.Interpolate;
+            rb.collisionDetectionMode = CollisionDetectionMode.ContinuousSpeculative;
 
             var grab = go.GetComponent<XRGrabInteractable>();
             if (grab == null)
             {
                 grab = Undo.AddComponent<XRGrabInteractable>(go);
-                grab.movementType = XRBaseInteractable.MovementType.Instantaneous;
                 updated++;
             }
+            grab.movementType = XRBaseInteractable.MovementType.Instantaneous;
+            grab.throwOnDetach = false;
 
             var piece = go.GetComponent<VRGrabbablePiece>();
             if (piece == null)

@@ -2,6 +2,7 @@ using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.XR.Interaction.Toolkit;
 using UnityEngine.XR.Interaction.Toolkit.Interactables;
+using ProjectXR.VR;
 
 namespace ProjectXR.Core
 {
@@ -82,11 +83,50 @@ namespace ProjectXR.Core
                 sc.radius = 0.8f;
             }
 
+            ConfigureMedicalSupplyGrab();
+
             xrInteractable = GetComponent<XRBaseInteractable>();
             if (xrInteractable == null)
                 xrInteractable = gameObject.AddComponent<XRSimpleInteractable>();
 
             xrInteractable.selectEntered.AddListener(HandleXRSelectEntered);
+        }
+
+        private void ConfigureMedicalSupplyGrab()
+        {
+            MedicalPieceType pieceType;
+            if (name.Contains("Gants") || objectIdentifier == "Gants")
+                pieceType = MedicalPieceType.Gloves;
+            else if (name.Contains("Trousse") || name.Contains("Compress") || objectIdentifier == "Compresses")
+                pieceType = MedicalPieceType.Compress;
+            else
+                return;
+
+            var collider = GetComponent<Collider>();
+            if (collider == null)
+                collider = gameObject.AddComponent<BoxCollider>();
+            collider.enabled = true;
+            collider.isTrigger = false;
+
+            var body = GetComponent<Rigidbody>();
+            if (body == null)
+                body = gameObject.AddComponent<Rigidbody>();
+            body.mass = 0.25f;
+            body.useGravity = false;
+            body.isKinematic = false;
+            body.interpolation = RigidbodyInterpolation.Interpolate;
+            body.collisionDetectionMode = CollisionDetectionMode.ContinuousSpeculative;
+
+            var grab = GetComponent<XRGrabInteractable>();
+            if (grab == null)
+                grab = gameObject.AddComponent<XRGrabInteractable>();
+            grab.movementType = XRBaseInteractable.MovementType.Instantaneous;
+            grab.throwOnDetach = false;
+
+            var medicalPiece = GetComponent<VRGrabbablePiece>();
+            if (medicalPiece == null)
+                medicalPiece = gameObject.AddComponent<VRGrabbablePiece>();
+            medicalPiece.pieceType = pieceType;
         }
 
         private void HandleXRSelectEntered(SelectEnterEventArgs args)
